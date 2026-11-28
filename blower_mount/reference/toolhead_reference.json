@@ -1,0 +1,2545 @@
+{
+  "units": "mm",
+  "frame": "STEP assembly coordinates, Z up, -Y toolhead front, +Y back (carriage)",
+  "magnets": [
+    {
+      "key": "NAUO23",
+      "set": "shroud",
+      "diameter": 4.0,
+      "center_x": -364.2746,
+      "center_z": -194.4249,
+      "y_min": 239.3747,
+      "y_max": 242.3747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO24",
+      "set": "shroud",
+      "diameter": 4.0,
+      "center_x": -308.7746,
+      "center_z": -194.4249,
+      "y_min": 239.3747,
+      "y_max": 242.3747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO25",
+      "set": "shroud",
+      "diameter": 4.0,
+      "center_x": -364.7746,
+      "center_z": -140.6749,
+      "y_min": 239.3747,
+      "y_max": 242.3747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO22",
+      "set": "shroud",
+      "diameter": 4.0,
+      "center_x": -308.2746,
+      "center_z": -140.6749,
+      "y_min": 239.3747,
+      "y_max": 242.3747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO26",
+      "set": "toolhead",
+      "diameter": 4.0,
+      "center_x": -364.2746,
+      "center_z": -194.4282,
+      "y_min": 242.2747,
+      "y_max": 245.2747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO27",
+      "set": "toolhead",
+      "diameter": 4.0,
+      "center_x": -308.7746,
+      "center_z": -194.4282,
+      "y_min": 242.2747,
+      "y_max": 245.2747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO29",
+      "set": "toolhead",
+      "diameter": 4.0,
+      "center_x": -364.7746,
+      "center_z": -140.6749,
+      "y_min": 242.2747,
+      "y_max": 245.2747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "NAUO28",
+      "set": "toolhead",
+      "diameter": 4.0,
+      "center_x": -308.2746,
+      "center_z": -140.6749,
+      "y_min": 242.2747,
+      "y_max": 245.2747,
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "magnet_summary": {
+    "count_shroud_side": 4,
+    "count_toolhead_side": 4,
+    "length": 3.0,
+    "shroud_set_y": [
+      239.3747,
+      242.3747
+    ],
+    "toolhead_set_y": [
+      242.2747,
+      245.2747
+    ],
+    "contact_y_shroud_magnet_front_face": 242.3747,
+    "contact_y_toolhead_magnet_rear_face": 242.2747,
+    "note": "Shroud-side magnet face (y_max) overlaps the toolhead magnet face (y_min) by 0.1 mm in the CAD, i.e. they touch at Y ~ 242.35. The shroud magnet extends toward -Y (front) by its length."
+  },
+  "mating": {
+    "install_plate_key": "NAUO5",
+    "install_plate_bbox": {
+      "min": [
+        -367.5987,
+        240.0547,
+        -222.2491
+      ],
+      "max": [
+        -305.4504,
+        250.7747,
+        -123.1007
+      ]
+    },
+    "sliding_panel_key": "NAUO6",
+    "sliding_panel_bbox": {
+      "min": [
+        -367.5246,
+        242.2747,
+        -204.6749
+      ],
+      "max": [
+        -305.5246,
+        252.7747,
+        -155.1749
+      ]
+    },
+    "plate_front_face_y": 242.2747,
+    "plate_front_faces": [
+      {
+        "y": 242.2747,
+        "area": 2993.8,
+        "x_range": [
+          -366.0725,
+          -307.1784
+        ],
+        "z_range": [
+          -220.521,
+          -124.8298
+        ],
+        "axis_dir_y": -1.0
+      },
+      {
+        "y": 242.8747,
+        "area": 430.8,
+        "x_range": [
+          -367.5298,
+          -305.5193
+        ],
+        "z_range": [
+          -222.1801,
+          -123.1697
+        ],
+        "axis_dir_y": -1.0
+      }
+    ],
+    "toolhead_magnet_pockets_in_install_plate": [
+      {
+        "radius": 2.0,
+        "center_x": -364.2746,
+        "center_z": -194.4282,
+        "y_front": 242.2747,
+        "y_back": 245.2747
+      },
+      {
+        "radius": 2.0,
+        "center_x": -308.7746,
+        "center_z": -194.4282,
+        "y_front": 242.2747,
+        "y_back": 245.2747
+      },
+      {
+        "radius": 2.0,
+        "center_x": -364.7746,
+        "center_z": -140.6749,
+        "y_front": 242.2747,
+        "y_back": 245.2747
+      },
+      {
+        "radius": 2.0,
+        "center_x": -308.2746,
+        "center_z": -140.6749,
+        "y_front": 242.2747,
+        "y_back": 245.2747
+      }
+    ],
+    "pocket_depth": 3.0,
+    "magnet_front_flush_with_plate_face": true,
+    "kept_parts_crossing_the_mating_plane_toward_front": [
+      {
+        "key": "NAUO1",
+        "name": ") gear case",
+        "part_no": "JXHSV08-06009-a",
+        "front_most_y": 213.9747,
+        "protrudes_in_front_of_plate_mm": 28.3,
+        "bbox": {
+          "min": [
+            -365.1832,
+            213.9747,
+            -166.0749
+          ],
+          "max": [
+            -318.8659,
+            243.2747,
+            -124.6749
+          ]
+        }
+      },
+      {
+        "key": "NAUO3",
+        "name": "2 air deflector2",
+        "part_no": "JXHSV08-06034-d",
+        "front_most_y": 237.5218,
+        "protrudes_in_front_of_plate_mm": 4.7529,
+        "bbox": {
+          "min": [
+            -346.5246,
+            237.5218,
+            -221.191
+          ],
+          "max": [
+            -315.5246,
+            284.249,
+            -199.0863
+          ]
+        }
+      },
+      {
+        "key": "NAUO4",
+        "name": "36 step motor",
+        "part_no": "JXHSV08-06023-f",
+        "front_most_y": 241.8747,
+        "protrudes_in_front_of_plate_mm": 0.4,
+        "bbox": {
+          "min": [
+            -376.1832,
+            241.8747,
+            -161.9249
+          ],
+          "max": [
+            -320.1659,
+            281.2747,
+            -83.1179
+          ]
+        }
+      },
+      {
+        "key": "NAUO12",
+        "name": ".2 planet carrier ratio5.2",
+        "part_no": "JXHSV08-06011-a",
+        "front_most_y": 219.4747,
+        "protrudes_in_front_of_plate_mm": 22.8,
+        "bbox": {
+          "min": [
+            -355.5145,
+            219.4747,
+            -154.6826
+          ],
+          "max": [
+            -331.1466,
+            246.2747,
+            -130.2324
+          ]
+        }
+      },
+      {
+        "key": "NAUO35",
+        "name": "proximity switch NC",
+        "part_no": "JXHSV08-06040-f",
+        "front_most_y": 229.2747,
+        "protrudes_in_front_of_plate_mm": 13.0,
+        "bbox": {
+          "min": [
+            -358.5246,
+            229.2747,
+            -222.1749
+          ],
+          "max": [
+            -346.5246,
+            243.5247,
+            -174.7749
+          ]
+        }
+      },
+      {
+        "key": "NAUO41",
+        "name": "external diameter4mm inner diameter2mm ptfe tube",
+        "part_no": "",
+        "front_most_y": 223.045,
+        "protrudes_in_front_of_plate_mm": 19.2297,
+        "bbox": {
+          "min": [
+            -341.1415,
+            223.045,
+            -129.8986
+          ],
+          "max": [
+            -333.6994,
+            498.6669,
+            136.4975
+          ]
+        }
+      },
+      {
+        "key": "NAUO48",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 236.6747,
+        "protrudes_in_front_of_plate_mm": 5.6,
+        "bbox": {
+          "min": [
+            -325.4159,
+            236.6747,
+            -136.1317
+          ],
+          "max": [
+            -319.9159,
+            251.6747,
+            -130.6317
+          ]
+        }
+      },
+      {
+        "key": "NAUO49",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 236.6747,
+        "protrudes_in_front_of_plate_mm": 5.6,
+        "bbox": {
+          "min": [
+            -364.1332,
+            236.6747,
+            -156.7181
+          ],
+          "max": [
+            -358.6332,
+            251.6747,
+            -151.2181
+          ]
+        }
+      },
+      {
+        "key": "NAUO56",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 239.2747,
+        "protrudes_in_front_of_plate_mm": 3.0,
+        "bbox": {
+          "min": [
+            -318.5746,
+            239.2747,
+            -197.4249
+          ],
+          "max": [
+            -313.0746,
+            254.2747,
+            -191.9249
+          ]
+        }
+      },
+      {
+        "key": "NAUO57",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 239.2747,
+        "protrudes_in_front_of_plate_mm": 3.0,
+        "bbox": {
+          "min": [
+            -313.5746,
+            239.2747,
+            -161.4249
+          ],
+          "max": [
+            -308.0746,
+            254.2747,
+            -155.9249
+          ]
+        }
+      },
+      {
+        "key": "NAUO60",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 239.2747,
+        "protrudes_in_front_of_plate_mm": 3.0,
+        "bbox": {
+          "min": [
+            -364.2746,
+            239.2747,
+            -203.9249
+          ],
+          "max": [
+            -358.7746,
+            254.2747,
+            -198.4249
+          ]
+        }
+      },
+      {
+        "key": "NAUO61",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 219.0547,
+        "protrudes_in_front_of_plate_mm": 23.22,
+        "bbox": {
+          "min": [
+            -333.4496,
+            219.0547,
+            -192.9249
+          ],
+          "max": [
+            -328.9496,
+            251.5547,
+            -188.4249
+          ]
+        }
+      },
+      {
+        "key": "NAUO69",
+        "name": "hex socket cylindrical head screws",
+        "part_no": "",
+        "front_most_y": 234.4747,
+        "protrudes_in_front_of_plate_mm": 7.8,
+        "bbox": {
+          "min": [
+            -355.2746,
+            234.4747,
+            -202.7249
+          ],
+          "max": [
+            -349.7746,
+            249.4747,
+            -197.2249
+          ]
+        }
+      }
+    ],
+    "note": "The toolhead magnets sit in 4.0 mm pockets (3.0 mm deep) flush with the plate front face. The new shroud rear face meets the plate front face (Y = plate_front_face_y); each shroud magnet sits in the shroud with its front face at y_max (touching the toolhead magnet)."
+  },
+  "fan_5020": {
+    "key": "NAUO46",
+    "bbox": {
+      "min": [
+        -364.4804,
+        194.6747,
+        -208.6609
+      ],
+      "max": [
+        -314.0699,
+        214.6742,
+        -156.9911
+      ]
+    },
+    "intake_face_y": 194.6747,
+    "intake_opening_diameter": 34.0,
+    "intake_center_xz": [
+      -336.4693,
+      -185.1615
+    ],
+    "rear_face_y": 214.6742,
+    "outlet_mouth": {
+      "plane_z": -208.6609,
+      "flow_direction": [
+        0,
+        0,
+        -1
+      ],
+      "x_range": [
+        -362.7063,
+        -319.1571
+      ],
+      "y_range": [
+        195.4005,
+        213.495
+      ],
+      "bottom_open_at_center": true,
+      "width_x": 43.5492,
+      "depth_y": 18.0945,
+      "area": 788.0
+    },
+    "mounting_holes_in_fan": [
+      {
+        "radius": 2.1999,
+        "x": -360.9605,
+        "z": -166.8191,
+        "y": [
+          195.8747,
+          214.1742
+        ]
+      },
+      {
+        "radius": 2.1999,
+        "x": -360.8105,
+        "z": -166.9091,
+        "y": [
+          194.6747,
+          195.8747
+        ]
+      },
+      {
+        "radius": 2.1499,
+        "x": -317.1198,
+        "z": -204.971,
+        "y": [
+          195.8747,
+          214.6742
+        ]
+      },
+      {
+        "radius": 2.1499,
+        "x": -316.9698,
+        "z": -205.061,
+        "y": [
+          194.6747,
+          195.8747
+        ]
+      }
+    ],
+    "stock_screws": [
+      {
+        "key": "NAUO78",
+        "name": "hex socket cylindrical head screws",
+        "axis_point_xz": [
+          -360.8449,
+          -166.9249
+        ],
+        "axis_direction": [
+          0,
+          1,
+          0
+        ],
+        "head_radius": 2.25,
+        "shaft_radius": 1.25,
+        "head_y": [
+          214.6742,
+          216.8617
+        ],
+        "shaft_y": [
+          206.8742,
+          214.6742
+        ],
+        "head_side": "+Y (back)",
+        "tip_y": 206.8742,
+        "bbox": {
+          "min": [
+            -363.0949,
+            206.6742,
+            -169.1749
+          ],
+          "max": [
+            -358.5949,
+            217.1742,
+            -164.6749
+          ]
+        }
+      },
+      {
+        "key": "NAUO79",
+        "name": "hex socket cylindrical head screws",
+        "axis_point_xz": [
+          -316.8746,
+          -204.9749
+        ],
+        "axis_direction": [
+          0,
+          1,
+          0
+        ],
+        "head_radius": 2.25,
+        "shaft_radius": 1.25,
+        "head_y": [
+          215.6742,
+          217.8617
+        ],
+        "shaft_y": [
+          207.8742,
+          215.6742
+        ],
+        "head_side": "+Y (back)",
+        "tip_y": 207.8742,
+        "bbox": {
+          "min": [
+            -319.1246,
+            207.6742,
+            -207.2249
+          ],
+          "max": [
+            -314.6246,
+            218.1742,
+            -202.7249
+          ]
+        }
+      }
+    ],
+    "note": "Outlet blows toward -Z (down). Stock screws have their heads behind (+Y of) the fan ears and the shaft pointing to -Y; screw NAUO79 head is 1.0 mm off the fan back face in the CAD."
+  },
+  "nozzle": {
+    "heating_block_key": "NAUO20",
+    "tip_z": -224.0749,
+    "tip_xy": [
+      -335.6996,
+      225.0547
+    ],
+    "tip_flat_diameter": 0.8,
+    "heating_block_bbox": {
+      "min": [
+        -339.7996,
+        216.0547,
+        -224.0749
+      ],
+      "max": [
+        -330.7996,
+        234.0547,
+        -174.5749
+      ]
+    },
+    "heating_block_body_xy": [
+      [
+        -339.8,
+        221.55
+      ],
+      [
+        -330.8,
+        228.55
+      ]
+    ],
+    "note": "Nozzle axis is vertical. Tip is the lowest planar face of the heating block part."
+  },
+  "envelopes": {
+    "heating_block": {
+      "key": "NAUO20",
+      "name": "eating block",
+      "bbox": {
+        "min": [
+          -339.7996,
+          216.0547,
+          -224.0749
+        ],
+        "max": [
+          -330.7996,
+          234.0547,
+          -174.5749
+        ]
+      }
+    },
+    "silicone_sock": {
+      "key": "NAUO32",
+      "name": "silicone sock",
+      "bbox": {
+        "min": [
+          -342.6496,
+          218.8047,
+          -218.0749
+        ],
+        "max": [
+          -328.112,
+          231.3047,
+          -194.0749
+        ]
+      }
+    },
+    "ceramic_heater": {
+      "key": "NAUO30",
+      "name": "ceramic heating plate",
+      "bbox": {
+        "min": [
+          -344.2796,
+          221.7547,
+          -215.2749
+        ],
+        "max": [
+          -339.1948,
+          228.3547,
+          -169.3333
+        ]
+      }
+    },
+    "thermistor": {
+      "key": "NAUO31",
+      "name": "extruder thermistor",
+      "bbox": {
+        "min": [
+          -359.9402,
+          223.7547,
+          -211.6749
+        ],
+        "max": [
+          -331.5996,
+          229.4547,
+          -169.6791
+        ]
+      }
+    },
+    "heating_plate_fastener": {
+      "key": "NAUO21",
+      "name": "heating plate fastener",
+      "bbox": {
+        "min": [
+          -341.0667,
+          220.0547,
+          -214.0749
+        ],
+        "max": [
+          -330.1667,
+          230.0547,
+          -206.0749
+        ]
+      }
+    },
+    "probe": {
+      "key": "NAUO35",
+      "name": "proximity switch NC",
+      "bbox": {
+        "min": [
+          -358.5246,
+          229.2747,
+          -222.1749
+        ],
+        "max": [
+          -346.5246,
+          243.5247,
+          -174.7749
+        ]
+      }
+    },
+    "cooling_aluminum_block": {
+      "key": "NAUO17",
+      "name": "ooling aluminum block",
+      "bbox": {
+        "min": [
+          -342.6996,
+          215.0547,
+          -193.0749
+        ],
+        "max": [
+          -328.6996,
+          240.0547,
+          -158.5749
+        ]
+      }
+    },
+    "gear_case": {
+      "key": "NAUO1",
+      "name": ") gear case",
+      "bbox": {
+        "min": [
+          -365.1832,
+          213.9747,
+          -166.0749
+        ],
+        "max": [
+          -318.8659,
+          243.2747,
+          -124.6749
+        ]
+      }
+    },
+    "stepper_36": {
+      "key": "NAUO4",
+      "name": "36 step motor",
+      "bbox": {
+        "min": [
+          -376.1832,
+          241.8747,
+          -161.9249
+        ],
+        "max": [
+          -320.1659,
+          281.2747,
+          -83.1179
+        ]
+      }
+    },
+    "mgn12_block": {
+      "key": "NAUO38",
+      "name": "liding block",
+      "bbox": {
+        "min": [
+          -359.2246,
+          252.7747,
+          -190.1749
+        ],
+        "max": [
+          -313.8246,
+          262.7747,
+          -163.1749
+        ]
+      }
+    },
+    "air_deflector2_rear": {
+      "key": "NAUO3",
+      "name": "2 air deflector2",
+      "bbox": {
+        "min": [
+          -346.5246,
+          237.5218,
+          -221.191
+        ],
+        "max": [
+          -315.5246,
+          284.249,
+          -199.0863
+        ]
+      }
+    },
+    "fan_3010_rear": {
+      "key": "NAUO34",
+      "name": "3010 turbofan",
+      "bbox": {
+        "min": [
+          -345.5246,
+          253.2126,
+          -218.5542
+        ],
+        "max": [
+          -315.5246,
+          284.0587,
+          -205.6187
+        ]
+      }
+    },
+    "extruder_handle": {
+      "key": "NAUO11",
+      "name": "extruder handle",
+      "bbox": {
+        "min": [
+          -334.0246,
+          220.3995,
+          -155.0918
+        ],
+        "max": [
+          -317.7308,
+          236.71,
+          -106.7094
+        ]
+      }
+    },
+    "belt_lock_blocks": [
+      {
+        "key": "NAUO7",
+        "bbox": {
+          "min": [
+            -363.5246,
+            242.9096,
+            -190.64
+          ],
+          "max": [
+            -357.5246,
+            249.8398,
+            -162.7098
+          ]
+        }
+      },
+      {
+        "key": "NAUO10",
+        "bbox": {
+          "min": [
+            -315.5246,
+            242.9096,
+            -190.64
+          ],
+          "max": [
+            -309.5246,
+            249.8398,
+            -162.7098
+          ]
+        }
+      }
+    ]
+  },
+  "hotend_stack_lowest_z": {
+    "NAUO20": -224.0749,
+    "NAUO32": -218.0749,
+    "NAUO30": -215.2749,
+    "NAUO31": -211.6749,
+    "NAUO21": -214.0749,
+    "NAUO35": -222.1749
+  },
+  "fan_2515": {
+    "key": "NAUO33",
+    "bbox": {
+      "min": [
+        -328.6996,
+        215.0547,
+        -190.0749
+      ],
+      "max": [
+        -313.6996,
+        240.0547,
+        -145.0749
+      ]
+    },
+    "face_toward_heatsink_x": -328.6996,
+    "intake_face_x": -313.6996,
+    "intake_normal": [
+      1,
+      0,
+      0
+    ],
+    "face_rect_y": [
+      215.0547,
+      240.0547
+    ],
+    "face_rect_z": [
+      -190.0749,
+      -165.0749
+    ],
+    "face_rect_note": "25 x 25 mm square fan body face on the +X side. The 4 mm tube / pipe part of the part extends further up (see bbox z max).",
+    "bore_diameter": 23.0,
+    "heatsink_block_bbox": {
+      "min": [
+        -342.6996,
+        215.0547,
+        -193.0749
+      ],
+      "max": [
+        -328.6996,
+        240.0547,
+        -158.5749
+      ]
+    },
+    "note": "The fan sits on the +X side of the cooling aluminum block (heatsink); its free +X face (intake, per the task) must stay open. Heatsink exhaust leaves through the block, which spans X -342.6996..-328.6996."
+  },
+  "removed_parts": [
+    {
+      "key": "NAUO8",
+      "name": "air deflector cover plate3",
+      "part_no": "JXHSV08-06032-d",
+      "bbox": {
+        "min": [
+          -364.1792,
+          193.9545,
+          -220.3652
+        ],
+        "max": [
+          -308.8699,
+          206.3742,
+          -208.3728
+        ]
+      }
+    },
+    {
+      "key": "NAUO9",
+      "name": "5020 air duct 5020",
+      "part_no": "JXHSV08-06029-d",
+      "bbox": {
+        "min": [
+          -364.3491,
+          194.6742,
+          -220.7492
+        ],
+        "max": [
+          -308.7,
+          233.8742,
+          -200.2749
+        ]
+      }
+    },
+    {
+      "key": "NAUO22",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -310.2746,
+          239.3747,
+          -142.6749
+        ],
+        "max": [
+          -306.2746,
+          242.3747,
+          -138.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO23",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -366.2746,
+          239.3747,
+          -196.4249
+        ],
+        "max": [
+          -362.2746,
+          242.3747,
+          -192.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO24",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -310.7746,
+          239.3747,
+          -196.4249
+        ],
+        "max": [
+          -306.7746,
+          242.3747,
+          -192.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO25",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -366.7746,
+          239.3747,
+          -142.6749
+        ],
+        "max": [
+          -362.7746,
+          242.3747,
+          -138.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO87",
+      "name": "xtruder adapter plate lower plate",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -364.5246,
+          203.9747,
+          -161.1749
+        ],
+        "max": [
+          -308.5246,
+          213.9747,
+          -126.1749
+        ]
+      }
+    },
+    {
+      "key": "NAUO88",
+      "name": "xtruder adapter plate top plate",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -355.5246,
+          197.3747,
+          -155.1749
+        ],
+        "max": [
+          -308.5246,
+          207.3747,
+          -126.1749
+        ]
+      }
+    },
+    {
+      "key": "NAUO89",
+      "name": "2 extruder wire harness2",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -472.5158,
+          221.2747,
+          -134.6861
+        ],
+        "max": [
+          -344.6996,
+          470.0837,
+          151.71
+        ]
+      }
+    }
+  ],
+  "stock_shroud_envelope": {
+    "min": [
+      -366.7746,
+      193.9545,
+      -220.7492
+    ],
+    "max": [
+      -306.2746,
+      242.3747,
+      -138.6749
+    ]
+  },
+  "stock_shroud_envelope_parts": [
+    "NAUO8",
+    "NAUO9",
+    "NAUO22",
+    "NAUO23",
+    "NAUO24",
+    "NAUO25"
+  ],
+  "toolboard_pcbs_envelope": {
+    "min": [
+      -364.5246,
+      197.3747,
+      -161.1749
+    ],
+    "max": [
+      -308.5246,
+      213.9747,
+      -126.1749
+    ]
+  },
+  "kept_parts": [
+    {
+      "key": "NAUO1",
+      "name": ") gear case",
+      "part_no": "JXHSV08-06009-a",
+      "bbox": {
+        "min": [
+          -365.1832,
+          213.9747,
+          -166.0749
+        ],
+        "max": [
+          -318.8659,
+          243.2747,
+          -124.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO2",
+      "name": "xtruder wire clip plate",
+      "part_no": "JXHSV08-06031-d",
+      "bbox": {
+        "min": [
+          -353.6996,
+          216.4636,
+          -134.736
+        ],
+        "max": [
+          -344.6996,
+          234.0858,
+          -124.6138
+        ]
+      }
+    },
+    {
+      "key": "NAUO3",
+      "name": "2 air deflector2",
+      "part_no": "JXHSV08-06034-d",
+      "bbox": {
+        "min": [
+          -346.5246,
+          237.5218,
+          -221.191
+        ],
+        "max": [
+          -315.5246,
+          284.249,
+          -199.0863
+        ]
+      }
+    },
+    {
+      "key": "NAUO4",
+      "name": "36 step motor",
+      "part_no": "JXHSV08-06023-f",
+      "bbox": {
+        "min": [
+          -376.1832,
+          241.8747,
+          -161.9249
+        ],
+        "max": [
+          -320.1659,
+          281.2747,
+          -83.1179
+        ]
+      }
+    },
+    {
+      "key": "NAUO5",
+      "name": "xtruder install plate",
+      "part_no": "JXHSV08-06008-d",
+      "bbox": {
+        "min": [
+          -367.5987,
+          240.0547,
+          -222.2491
+        ],
+        "max": [
+          -305.4504,
+          250.7747,
+          -123.1007
+        ]
+      }
+    },
+    {
+      "key": "NAUO6",
+      "name": "xtruder sliding panel",
+      "part_no": "JXHSV08-06001-b",
+      "bbox": {
+        "min": [
+          -367.5246,
+          242.2747,
+          -204.6749
+        ],
+        "max": [
+          -305.5246,
+          252.7747,
+          -155.1749
+        ]
+      }
+    },
+    {
+      "key": "NAUO7",
+      "name": "2 belt lock block",
+      "part_no": "JXHSV08-06025-d",
+      "bbox": {
+        "min": [
+          -363.5246,
+          242.9096,
+          -190.64
+        ],
+        "max": [
+          -357.5246,
+          249.8398,
+          -162.7098
+        ]
+      }
+    },
+    {
+      "key": "NAUO10",
+      "name": "2 belt lock block",
+      "part_no": "JXHSV08-06025-d",
+      "bbox": {
+        "min": [
+          -315.5246,
+          242.9096,
+          -190.64
+        ],
+        "max": [
+          -309.5246,
+          249.8398,
+          -162.7098
+        ]
+      }
+    },
+    {
+      "key": "NAUO11",
+      "name": "extruder handle",
+      "part_no": "JXHSV06-08002-d",
+      "bbox": {
+        "min": [
+          -334.0246,
+          220.3995,
+          -155.0918
+        ],
+        "max": [
+          -317.7308,
+          236.71,
+          -106.7094
+        ]
+      }
+    },
+    {
+      "key": "NAUO12",
+      "name": ".2 planet carrier ratio5.2",
+      "part_no": "JXHSV08-06011-a",
+      "bbox": {
+        "min": [
+          -355.5145,
+          219.4747,
+          -154.6826
+        ],
+        "max": [
+          -331.1466,
+          246.2747,
+          -130.2324
+        ]
+      }
+    },
+    {
+      "key": "NAUO13",
+      "name": "0.5",
+      "part_no": "JXHSV08-06012-d",
+      "bbox": {
+        "min": [
+          -345.7767,
+          242.4747,
+          -140.6454
+        ],
+        "max": [
+          -333.0484,
+          246.2247,
+          -127.9172
+        ]
+      }
+    },
+    {
+      "key": "NAUO14",
+      "name": "0.5",
+      "part_no": "JXHSV08-06012-d",
+      "bbox": {
+        "min": [
+          -357.8308,
+          242.4747,
+          -152.4748
+        ],
+        "max": [
+          -345.1005,
+          246.2247,
+          -139.7445
+        ]
+      }
+    },
+    {
+      "key": "NAUO15",
+      "name": "0.5",
+      "part_no": "JXHSV08-06012-d",
+      "bbox": {
+        "min": [
+          -341.562,
+          242.4747,
+          -157.0003
+        ],
+        "max": [
+          -328.8289,
+          246.2247,
+          -144.2672
+        ]
+      }
+    },
+    {
+      "key": "NAUO16",
+      "name": "handle spindle",
+      "part_no": "JXHSV08-06014-a",
+      "bbox": {
+        "min": [
+          -325.7974,
+          219.5547,
+          -153.0918
+        ],
+        "max": [
+          -322.7974,
+          237.5547,
+          -150.0918
+        ]
+      }
+    },
+    {
+      "key": "NAUO17",
+      "name": "ooling aluminum block",
+      "part_no": "JXHSV08-06022-a",
+      "bbox": {
+        "min": [
+          -342.6996,
+          215.0547,
+          -193.0749
+        ],
+        "max": [
+          -328.6996,
+          240.0547,
+          -158.5749
+        ]
+      }
+    },
+    {
+      "key": "NAUO18",
+      "name": "extrusion gear 25 tooth",
+      "part_no": "JXHSV08-06041-a",
+      "bbox": {
+        "min": [
+          -336.2701,
+          223.0547,
+          -150.4249
+        ],
+        "max": [
+          -322.779,
+          234.0547,
+          -136.958
+        ]
+      }
+    },
+    {
+      "key": "NAUO19",
+      "name": "extrusion gear 25 tooth",
+      "part_no": "JXHSV08-06041-a",
+      "bbox": {
+        "min": [
+          -348.7737,
+          222.9747,
+          -150.4249
+        ],
+        "max": [
+          -335.2852,
+          233.9747,
+          -136.946
+        ]
+      }
+    },
+    {
+      "key": "NAUO20",
+      "name": "eating block",
+      "part_no": "JXHSV08-06024-a",
+      "bbox": {
+        "min": [
+          -339.7996,
+          216.0547,
+          -224.0749
+        ],
+        "max": [
+          -330.7996,
+          234.0547,
+          -174.5749
+        ]
+      }
+    },
+    {
+      "key": "NAUO21",
+      "name": "heating plate fastener",
+      "part_no": "JXHSV08-06026-b",
+      "bbox": {
+        "min": [
+          -341.0667,
+          220.0547,
+          -214.0749
+        ],
+        "max": [
+          -330.1667,
+          230.0547,
+          -206.0749
+        ]
+      }
+    },
+    {
+      "key": "NAUO26",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -366.2746,
+          242.2747,
+          -196.4282
+        ],
+        "max": [
+          -362.2746,
+          245.2747,
+          -192.4282
+        ]
+      }
+    },
+    {
+      "key": "NAUO27",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -310.7746,
+          242.2747,
+          -196.4282
+        ],
+        "max": [
+          -306.7746,
+          245.2747,
+          -192.4282
+        ]
+      }
+    },
+    {
+      "key": "NAUO28",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -310.2746,
+          242.2747,
+          -142.6749
+        ],
+        "max": [
+          -306.2746,
+          245.2747,
+          -138.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO29",
+      "name": "magnet",
+      "part_no": "JXHSV08-06028-a",
+      "bbox": {
+        "min": [
+          -366.7746,
+          242.2747,
+          -142.6749
+        ],
+        "max": [
+          -362.7746,
+          245.2747,
+          -138.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO30",
+      "name": "ceramic heating plate",
+      "part_no": "JXHSV08-06032-f",
+      "bbox": {
+        "min": [
+          -344.2796,
+          221.7547,
+          -215.2749
+        ],
+        "max": [
+          -339.1948,
+          228.3547,
+          -169.3333
+        ]
+      }
+    },
+    {
+      "key": "NAUO31",
+      "name": "extruder thermistor",
+      "part_no": "JXHSV08-06033-f",
+      "bbox": {
+        "min": [
+          -359.9402,
+          223.7547,
+          -211.6749
+        ],
+        "max": [
+          -331.5996,
+          229.4547,
+          -169.6791
+        ]
+      }
+    },
+    {
+      "key": "NAUO32",
+      "name": "silicone sock",
+      "part_no": "JXHSV08-06035-f",
+      "bbox": {
+        "min": [
+          -342.6496,
+          218.8047,
+          -218.0749
+        ],
+        "max": [
+          -328.112,
+          231.3047,
+          -194.0749
+        ]
+      }
+    },
+    {
+      "key": "NAUO33",
+      "name": "24V2515 pipe cooling fan",
+      "part_no": "JXHSV08-06038-f",
+      "bbox": {
+        "min": [
+          -328.6996,
+          215.0547,
+          -190.0749
+        ],
+        "max": [
+          -313.6996,
+          240.0547,
+          -145.0749
+        ]
+      }
+    },
+    {
+      "key": "NAUO34",
+      "name": "3010 turbofan",
+      "part_no": "JXHSV08-06039-f",
+      "bbox": {
+        "min": [
+          -345.5246,
+          253.2126,
+          -218.5542
+        ],
+        "max": [
+          -315.5246,
+          284.0587,
+          -205.6187
+        ]
+      }
+    },
+    {
+      "key": "NAUO35",
+      "name": "proximity switch NC",
+      "part_no": "JXHSV08-06040-f",
+      "bbox": {
+        "min": [
+          -358.5246,
+          229.2747,
+          -222.1749
+        ],
+        "max": [
+          -346.5246,
+          243.5247,
+          -174.7749
+        ]
+      }
+    },
+    {
+      "key": "NAUO36",
+      "name": "hexagonal cylindrical head shoulder screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -338.0996,
+          228.8547,
+          -200.5749
+        ],
+        "max": [
+          -333.2996,
+          233.6547,
+          -189.0749
+        ]
+      }
+    },
+    {
+      "key": "NAUO37",
+      "name": "hexagonal cylindrical head shoulder screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -338.0996,
+          216.4547,
+          -200.5749
+        ],
+        "max": [
+          -333.2996,
+          221.2547,
+          -189.0749
+        ]
+      }
+    },
+    {
+      "key": "NAUO38",
+      "name": "liding block",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -359.2246,
+          252.7747,
+          -190.1749
+        ],
+        "max": [
+          -313.8246,
+          262.7747,
+          -163.1749
+        ]
+      }
+    },
+    {
+      "key": "NAUO39",
+      "name": "ptfe tube quick plug adapter tube clip",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -340.65,
+          220.9999,
+          -123.3605
+        ],
+        "max": [
+          -330.7378,
+          232.5547,
+          -120.4098
+        ]
+      }
+    },
+    {
+      "key": "NAUO40",
+      "name": "ptfe tube quick coupling",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -340.6996,
+          220.0329,
+          -128.7546
+        ],
+        "max": [
+          -330.6996,
+          230.0443,
+          -120.6816
+        ]
+      }
+    },
+    {
+      "key": "NAUO41",
+      "name": "external diameter4mm inner diameter2mm ptfe tube",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -341.1415,
+          223.045,
+          -129.8986
+        ],
+        "max": [
+          -333.6994,
+          498.6669,
+          136.4975
+        ]
+      }
+    },
+    {
+      "key": "NAUO42",
+      "name": "thread warp0.7 external diameter5 length10 304 stainless steel spring",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -315.7994,
+          225.3255,
+          -132.9235
+        ],
+        "max": [
+          -305.5496,
+          231.8244,
+          -126.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO43",
+      "name": "gear shaft",
+      "part_no": "JXHSV06-08016-a",
+      "bbox": {
+        "min": [
+          -331.5246,
+          220.5547,
+          -145.6749
+        ],
+        "max": [
+          -327.5246,
+          236.5547,
+          -141.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO44",
+      "name": "insulated column",
+      "part_no": "JXHSV08-06042-d",
+      "bbox": {
+        "min": [
+          -333.4996,
+          226.1047,
+          -147.6499
+        ],
+        "max": [
+          -325.5496,
+          231.0047,
+          -139.6999
+        ]
+      }
+    },
+    {
+      "key": "NAUO45",
+      "name": "motor knob",
+      "part_no": "JXHACOT500-05016-d",
+      "bbox": {
+        "min": [
+          -360.2923,
+          273.2747,
+          -161.9426
+        ],
+        "max": [
+          -323.7568,
+          284.2747,
+          -125.4071
+        ]
+      }
+    },
+    {
+      "key": "NAUO46",
+      "name": "5020 turbofan",
+      "part_no": "JXHSV08-06037-f",
+      "bbox": {
+        "min": [
+          -364.4804,
+          194.6747,
+          -208.6609
+        ],
+        "max": [
+          -314.0699,
+          214.6742,
+          -156.9911
+        ]
+      }
+    },
+    {
+      "key": "NAUO47",
+      "name": "plain washer",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -316.6996,
+          224.0747,
+          -134.1749
+        ],
+        "max": [
+          -315.7996,
+          233.0747,
+          -125.1749
+        ]
+      }
+    },
+    {
+      "key": "NAUO48",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -325.4159,
+          236.6747,
+          -136.1317
+        ],
+        "max": [
+          -319.9159,
+          251.6747,
+          -130.6317
+        ]
+      }
+    },
+    {
+      "key": "NAUO49",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -364.1332,
+          236.6747,
+          -156.7181
+        ],
+        "max": [
+          -358.6332,
+          251.6747,
+          -151.2181
+        ]
+      }
+    },
+    {
+      "key": "NAUO50",
+      "name": "hexagon socket cap screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -345.6996,
+          217.8047,
+          -163.8249
+        ],
+        "max": [
+          -326.6996,
+          223.3047,
+          -158.3249
+        ]
+      }
+    },
+    {
+      "key": "NAUO51",
+      "name": "hexagon socket cap screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -345.6996,
+          226.8047,
+          -163.8249
+        ],
+        "max": [
+          -326.6996,
+          232.3047,
+          -158.3249
+        ]
+      }
+    },
+    {
+      "key": "NAUO52",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -321.5246,
+          243.6247,
+          -190.4249
+        ],
+        "max": [
+          -306.5246,
+          249.1247,
+          -184.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO53",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -321.5246,
+          243.6247,
+          -168.4249
+        ],
+        "max": [
+          -306.5246,
+          249.1247,
+          -162.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO54",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -366.5246,
+          243.6247,
+          -168.4249
+        ],
+        "max": [
+          -351.5246,
+          249.1247,
+          -162.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO55",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -366.5246,
+          243.6247,
+          -190.4249
+        ],
+        "max": [
+          -351.5246,
+          249.1247,
+          -184.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO56",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -318.5746,
+          239.2747,
+          -197.4249
+        ],
+        "max": [
+          -313.0746,
+          254.2747,
+          -191.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO57",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -313.5746,
+          239.2747,
+          -161.4249
+        ],
+        "max": [
+          -308.0746,
+          254.2747,
+          -155.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO58",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -328.2746,
+          247.914,
+          -204.9249
+        ],
+        "max": [
+          -322.7746,
+          255.914,
+          -199.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO59",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -344.2746,
+          247.914,
+          -204.9249
+        ],
+        "max": [
+          -338.7746,
+          255.914,
+          -199.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO60",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -364.2746,
+          239.2747,
+          -203.9249
+        ],
+        "max": [
+          -358.7746,
+          254.2747,
+          -198.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO61",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -333.4496,
+          219.0547,
+          -192.9249
+        ],
+        "max": [
+          -328.9496,
+          251.5547,
+          -188.4249
+        ]
+      }
+    },
+    {
+      "key": "NAUO62",
+      "name": "flat head knurled hand screw nickel-plated black",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -320.9236,
+          223.025,
+          -135.2218
+        ],
+        "max": [
+          -299.2236,
+          234.1212,
+          -124.1253
+        ]
+      }
+    },
+    {
+      "key": "NAUO63",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -320.4246,
+          254.8581,
+          -220.6238
+        ],
+        "max": [
+          -316.6246,
+          258.8146,
+          -213.4136
+        ]
+      }
+    },
+    {
+      "key": "NAUO64",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -344.4246,
+          278.739,
+          -218.2358
+        ],
+        "max": [
+          -340.6246,
+          282.6955,
+          -211.0255
+        ]
+      }
+    },
+    {
+      "key": "NAUO65",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -354.6996,
+          216.7747,
+          -132.4249
+        ],
+        "max": [
+          -339.6996,
+          222.2747,
+          -126.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO66",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -354.6996,
+          228.2747,
+          -132.4249
+        ],
+        "max": [
+          -339.6996,
+          233.7747,
+          -126.9249
+        ]
+      }
+    },
+    {
+      "key": "NAUO67",
+      "name": "hexagonal  cylindrical head shoulder screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -333.1996,
+          202.7747,
+          -131.6749
+        ],
+        "max": [
+          -327.1996,
+          218.1747,
+          -125.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO68",
+      "name": "hexagonal  cylindrical head shoulder screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -339.5246,
+          202.7747,
+          -156.1749
+        ],
+        "max": [
+          -333.5246,
+          218.1747,
+          -150.1749
+        ]
+      }
+    },
+    {
+      "key": "NAUO69",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -355.2746,
+          234.4747,
+          -202.7249
+        ],
+        "max": [
+          -349.7746,
+          249.4747,
+          -197.2249
+        ]
+      }
+    },
+    {
+      "key": "NAUO70",
+      "name": "M3X3 inner hexagon end set screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -339.2347,
+          226.4747,
+          -146.6736
+        ],
+        "max": [
+          -335.8959,
+          229.4747,
+          -143.3348
+        ]
+      }
+    },
+    {
+      "key": "NAUO71",
+      "name": "M3X3 inner hexagon end set screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -342.3647,
+          226.4747,
+          -140.885
+        ],
+        "max": [
+          -339.0258,
+          229.4747,
+          -137.5462
+        ]
+      }
+    },
+    {
+      "key": "NAUO72",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -331.6996,
+          235.3047,
+          -169.8249
+        ],
+        "max": [
+          -311.1996,
+          239.8047,
+          -165.3249
+        ]
+      }
+    },
+    {
+      "key": "NAUO73",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -331.6996,
+          215.3047,
+          -169.8249
+        ],
+        "max": [
+          -311.1996,
+          219.8047,
+          -165.3249
+        ]
+      }
+    },
+    {
+      "key": "NAUO74",
+      "name": "hexagon socket countersunk head screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -349.2946,
+          250.7147,
+          -169.4449
+        ],
+        "max": [
+          -343.7546,
+          256.7147,
+          -163.9049
+        ]
+      }
+    },
+    {
+      "key": "NAUO75",
+      "name": "hexagon socket countersunk head screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -329.2946,
+          250.7147,
+          -169.4449
+        ],
+        "max": [
+          -323.7546,
+          256.7147,
+          -163.9049
+        ]
+      }
+    },
+    {
+      "key": "NAUO76",
+      "name": "hexagon socket countersunk head screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -349.2946,
+          250.7147,
+          -189.4449
+        ],
+        "max": [
+          -343.7546,
+          256.7147,
+          -183.9049
+        ]
+      }
+    },
+    {
+      "key": "NAUO77",
+      "name": "hexagon socket countersunk head screw",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -329.2946,
+          250.7147,
+          -189.4449
+        ],
+        "max": [
+          -323.7546,
+          256.7147,
+          -183.9049
+        ]
+      }
+    },
+    {
+      "key": "NAUO78",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -363.0949,
+          206.6742,
+          -169.1749
+        ],
+        "max": [
+          -358.5949,
+          217.1742,
+          -164.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO79",
+      "name": "hex socket cylindrical head screws",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -319.1246,
+          207.6742,
+          -207.2249
+        ],
+        "max": [
+          -314.6246,
+          218.1742,
+          -202.7249
+        ]
+      }
+    },
+    {
+      "key": "NAUO80",
+      "name": ".78mm bearing bearing steel, inner diameter8mm, external diameter14mm, thickness4mm, flange15.6mm, thickness0.78mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -349.8246,
+          233.9747,
+          -151.4749
+        ],
+        "max": [
+          -334.2246,
+          237.9747,
+          -135.8749
+        ]
+      }
+    },
+    {
+      "key": "NAUO81",
+      "name": ".5mm bearing bearing steel, inner diameter 8mm, external diameter 12mm, thickness 3.5mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -348.0246,
+          219.4747,
+          -149.6749
+        ],
+        "max": [
+          -336.0246,
+          222.9747,
+          -137.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO82",
+      "name": ".5mm bearing bearing steel, inner diameter 5mm, external diameter 8mm, thickness 2.5mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -339.1954,
+          242.4747,
+          -154.6338
+        ],
+        "max": [
+          -331.1954,
+          244.9747,
+          -146.6338
+        ]
+      }
+    },
+    {
+      "key": "NAUO83",
+      "name": ".5mm bearing bearing steel, inner diameter 5mm, external diameter 8mm, thickness 2.5mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -355.4657,
+          242.4747,
+          -150.1097
+        ],
+        "max": [
+          -347.4657,
+          244.9747,
+          -142.1097
+        ]
+      }
+    },
+    {
+      "key": "NAUO84",
+      "name": ".5mm bearing bearing steel, inner diameter 5mm, external diameter 8mm, thickness 2.5mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -343.4126,
+          242.4747,
+          -138.2813
+        ],
+        "max": [
+          -335.4126,
+          244.9747,
+          -130.2813
+        ]
+      }
+    },
+    {
+      "key": "NAUO85",
+      "name": "mm bearing bearing steel, inner diameter 4mm, external diameter 8mm, thickness 3mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -333.5246,
+          231.0547,
+          -147.6749
+        ],
+        "max": [
+          -325.5246,
+          234.0547,
+          -139.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO86",
+      "name": "mm bearing bearing steel, inner diameter 4mm, external diameter 8mm, thickness 3mm",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -333.5246,
+          223.0547,
+          -147.6749
+        ],
+        "max": [
+          -325.5246,
+          226.0547,
+          -139.6749
+        ]
+      }
+    },
+    {
+      "key": "NAUO90",
+      "name": "external diameter4mm, inner diameter2mm, length16mm ptfe tube",
+      "part_no": "",
+      "bbox": {
+        "min": [
+          -337.6996,
+          223.0547,
+          -166.0749
+        ],
+        "max": [
+          -333.6996,
+          227.0547,
+          -150.0749
+        ]
+      }
+    }
+  ],
+  "shroud_magnet_neighbours_within_3mm": [
+    {
+      "magnet": "NAUO22",
+      "nearest_kept_part": null,
+      "distance": null
+    },
+    {
+      "magnet": "NAUO23",
+      "nearest_kept_part": "NAUO60",
+      "distance": 2.5387
+    },
+    {
+      "magnet": "NAUO24",
+      "nearest_kept_part": "NAUO56",
+      "distance": 2.3044
+    },
+    {
+      "magnet": "NAUO25",
+      "nearest_kept_part": "NAUO1",
+      "distance": 1.9469
+    }
+  ]
+}
