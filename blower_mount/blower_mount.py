@@ -51,7 +51,7 @@ class Params:
     pocket_d: float = 4.2             # press fit / glue, ABS shrinks holes a little
     pocket_depth: float = 3.1         # magnet ends 0.1 mm below the post face
     post_r: float = 2.80              # ring inner radius is 3.0 mm
-    post_gap: float = 0.05            # post face stops this far in front of the plate face
+    post_gap: float = 0.0             # post face seats on the plate face (hard stop)
     post_flat_tl: float = 1.9         # top-left post is cut flat at +X (gear case is 1.95 mm from the magnet)
     post_y0: float = 233.4            # posts start inside the rail / web
     # ---- frame: rails, bars, gussets -----------------------------------
@@ -93,13 +93,10 @@ class Params:
     aim_below_tip: float = 2.5            # jets cross the nozzle axis this far below the tip
     # sock / heater footprint in X (sock X -342.65..-328.11) +- 4 mm
     centre_x: tuple = (-346.65, -324.1)
-    wing_k_left: float = 0.45             # yaw slope of the left wing face (dY per dX)
-    wing_k_right: float = 0.45
-    wing_left_len: float = 11.35          # X length of the left wing (ends at X -358.0, thermistor starts at -359.9)
-    wing_right_len: float = 8.7           # ends at the inner wall
-    relief_x: tuple = (-320.6, -312.0)    # relief under the right screw head (NAUO79)
-    relief_y: tuple = (205.5, 219.5)
-    relief_depth: float = 0.7
+    wing_k_left: float = 1.0              # yaw slope of the left wing face (dY per dX), aims at the nozzle
+    wing_k_right: float = 1.0
+    wing_left_len: float = 4.5            # X length of the left wing; beyond it a closed strip (thermistor at X -359.9)
+    wing_right_len: float = 4.5           # X length of the right wing; beyond it a closed strip
 
 
 def _box(x0, x1, y0, y1, z0, z1):
@@ -182,7 +179,7 @@ class Design:
     def segments(self):
         p = self.p
         xl, xr = p.centre_x
-        xs = [p.outer_x[0], xl - p.wing_left_len, xl, xr, p.outer_x[1]]
+        xs = [p.outer_x[0], xl - p.wing_left_len, xl, xr, xr + p.wing_right_len, p.outer_x[1]]
         return list(zip(xs[:-1], xs[1:]))
 
     def outlet_faces(self):
@@ -191,10 +188,9 @@ class Design:
         out = {}
         xl, xr = p.centre_x
         ix0, ix1 = p.inner_x
-        segs = [("left_strip", ix0, xl - p.wing_left_len, 0.0),
-                ("left_wing", xl - p.wing_left_len, xl, p.wing_k_left),
+        segs = [("left_wing", xl - p.wing_left_len, xl, p.wing_k_left),
                 ("centre", xl, xr, 0.0),
-                ("right_wing", xr, ix1, p.wing_k_right)]
+                ("right_wing", xr, xr + p.wing_right_len, p.wing_k_right)]
         for name, a, b, k in segs:
             area = (b - a) * self.v * math.sqrt(1 + self.t ** 2 + k ** 2)
             out[name] = (a, b, area)
@@ -245,9 +241,12 @@ class Design:
         # cavity: same surface shifted back by 1 mm so the faces open cleanly
         cav = None
         xl, xr = p.centre_x
-        cut_x = [ix0, xl - p.wing_left_len, xl, xr, ix1]
-        for xa, xb in zip(cut_x[:-1], cut_x[1:]):
-            h = _hexa(xa, xb, self.z_floor_in, self.z_ceil, self.y_front_in, self.ys, shift=1.0)
+        cut_x = [ix0, xl - p.wing_left_len, xl, xr, xr + p.wing_right_len, ix1]
+        # the two outer strips keep a closed front wall (dead end of the manifold), the three
+        # inner segments open through the outlet faces
+        shifts = [-p.wall, 1.0, 1.0, 1.0, -p.wall]
+        for (xa, xb), sh in zip(zip(cut_x[:-1], cut_x[1:]), shifts):
+            h = _hexa(xa, xb, self.z_floor_in, self.z_ceil, self.y_front_in, self.ys, shift=sh)
             cav = h if cav is None else cav.union(h)
         # opening in the deck (fan mouth + clearance)
         m = self.mouth
@@ -263,11 +262,6 @@ class Design:
         lipL = _box(fx0 - c - p.lip_t, fx0 - c, self.y_front_in, self.fan["bbox"]["max"][1] - 0.7, zt - 0.2, zt + p.lip_h)
         lipR = _box(fx1 + c, fx1 + c + p.lip_t, self.y_front_in, 205.0, zt - 0.2, zt + p.lip_h)
         body = body.union(lipL).union(lipR)
-        # relief under the right fan screw head (distance >= 1.5 mm)
-        relief = _box(p.relief_x[0], p.relief_x[1], p.relief_y[0], p.relief_y[1],
-                      zt - p.relief_depth, zt + 3.0)
-        # do not cut the lip and the fan seat on the front part
-        body = body.cut(relief)
         return body
 
     def _plate(self):
