@@ -54,15 +54,19 @@ class Params:
     post_gap: float = 0.05            # post face stops this far in front of the plate face
     post_flat_tl: float = 1.9         # top-left post is cut flat at +X (gear case is 1.95 mm from the magnet)
     post_y0: float = 233.4            # posts start inside the rail / web
-    # ---- rails / bars --------------------------------------------------
-    rail_y0: float = 232.4
-    rail_y1: float = 237.4
-    rail_l_x: tuple = (-369.7, -366.4)    # left rail (envelope limit X -369.77)
-    rail_r_x: tuple = (-309.3, -303.4)    # right rail (envelope limit X -303.27 + rounding)
-    rail_z0: float = -222.5
-    bar_l_x: tuple = (-369.7, -364.8)
-    bar_r_x: tuple = (-312.6, -304.2)
-    bar_z: tuple = (-222.5, -208.66)      # on the bed, below the fan deck level
+    # ---- frame: rails, bars, gussets -----------------------------------
+    # The two vertical rails stand in FRONT of the 2515 fan (Y 215.05..240.05) so the open
+    # windows on both X sides of the 2515 fan and its heatsink stay free. Four short bars
+    # along Y carry the magnet posts from the rails.
+    rail_y: tuple = (207.0, 213.5)
+    rail_l_x: tuple = (-369.7, -366.7)    # envelope limit X -369.77, gear case starts at X -365.2
+    rail_r_x: tuple = (-309.3, -303.4)    # envelope limit X -303.27
+    bar_half_h: float = 2.8               # bars are as tall as the posts
+    pad_y0: float = 232.4                 # pad (bar widens to the post) Y range start
+    bar_end_y: float = 236.4              # bars / pads end here; the 45 deg gussets then stay out of the 2515 intake window
+    bed_bar_l_x: tuple = (-369.7, -364.8)
+    bed_bar_r_x: tuple = (-312.6, -304.2)
+    bed_bar_z: tuple = (-222.5, -208.66)  # lies on the bed, ties the rails to the plate
     # ---- front plate / fan retention ---------------------------------
     plate_x: tuple = (-366.0, -311.0)
     plate_y0: float = 191.1               # envelope: stock front 193.95 - 3 mm = 190.95
@@ -296,35 +300,46 @@ class Design:
         return plate
 
     def _frame(self):
-        """Magnet posts, pads, side rails and the two bars to the plate."""
+        """Rails, bed bars, magnet bars with 45 degree gussets, pads and posts."""
         p = self.p
-        ym = self.y_mate
-        y_face = ym - p.post_gap
+        y_face = self.y_mate - p.post_gap
         zs = [m["center_z"] for m in self.mag]
-        ztop = max(zs) + p.post_r
+        ztop = max(zs) + p.bar_half_h
+        ry0, ry1 = p.rail_y
+        y_end = p.bar_end_y
         f = None
 
         def add(a):
             nonlocal f
             f = a if f is None else f.union(a)
 
-        # rails
-        add(_box(p.rail_l_x[0], p.rail_l_x[1], p.rail_y0, p.rail_y1, p.rail_z0, ztop))
-        add(_box(p.rail_r_x[0], p.rail_r_x[1], p.rail_y0, p.rail_y1, p.rail_z0, ztop))
-        # bars along Y on the bed
-        add(_box(p.bar_l_x[0], p.bar_l_x[1], p.plate_y0 + 1.0, p.rail_y1, p.bar_z[0], p.bar_z[1]))
-        add(_box(p.bar_r_x[0], p.bar_r_x[1], p.plate_y0 + 1.0, p.rail_y1, p.bar_z[0], p.bar_z[1]))
+        # vertical rails
+        add(_box(p.rail_l_x[0], p.rail_l_x[1], ry0, ry1, p.floor_out_z, ztop))
+        add(_box(p.rail_r_x[0], p.rail_r_x[1], ry0, ry1, p.floor_out_z, ztop))
+        # bed bars from the plate to the rails
+        add(_box(p.bed_bar_l_x[0], p.bed_bar_l_x[1], p.plate_y0 + 1.0, ry1, p.bed_bar_z[0], p.bed_bar_z[1]))
+        add(_box(p.bed_bar_r_x[0], p.bed_bar_r_x[1], p.plate_y0 + 1.0, ry1, p.bed_bar_z[0], p.bed_bar_z[1]))
         for m in self.mag:
             cx, cz = m["center_x"], m["center_z"]
             left = cx < -336.0
-            # web from the pad to its rail
-            rx = p.rail_l_x[0] + 1.0 if left else p.rail_r_x[1] - 1.0
-            web = _box(min(cx, rx), max(cx, rx), p.rail_y0 + 1.0, p.rail_y1, cz - p.post_r, cz + p.post_r)
+            rx = p.rail_l_x if left else p.rail_r_x
+            zb, zt = cz - p.bar_half_h, cz + p.bar_half_h
+            # bar along Y from the rail to the pad
+            add(_box(rx[0], rx[1], ry1 - 0.5, y_end, zb, zt))
+            # 45 degree gusset under the bar so it prints without support
+            L = y_end - ry1
+            gus = (cq.Workplane("YZ", origin=(rx[0], 0, 0))
+                   .polyline([(ry1 - 0.5, zb), (y_end, zb), (ry1 - 0.5, zb - (L + 0.5))]).close()
+                   .extrude(rx[1] - rx[0]))
+            add(gus)
+            # pad from the rail to the post
+            xa, xb = (rx[0], cx) if left else (cx, rx[1])
+            add(_box(xa, xb, p.pad_y0, y_end, zb, zt))
             post = _cyl_y(cx, cz, p.post_r, p.post_y0, y_face)
             if m["key"] == "NAUO25":      # top-left, gear case on the +X side
                 cutter = _box(cx + p.post_flat_tl, cx + 10, p.post_y0 - 1, y_face + 1, cz - 10, cz + 10)
                 post = post.cut(cutter)
-            add(web.union(post))
+            add(post)
         return f
 
     def _magnet_pockets(self, s):

@@ -129,8 +129,17 @@ def main(quick=False):
     print(f"  min distance to probe: {res['min_distance'][checks.PROBE][0]:.3f}")
     print("== overlap volume with kept stock parts (mm3)")
     for k, (v, name) in res["intersections"].items():
-        print(f"  {k} {name[:30]} {v:.4f}")
+        note = "  (M2.5 screw thread engagement in the pilot hole, intended)" if k in checks.FAN_SCREWS else ""
+        print(f"  {k} {name[:30]} {v:.4f}{note}")
+    blk = checks.window_blockage(shape.wrapped, d.ref)
+    print("== air windows (volume of the part inside, mm3)")
+    for k, v in blk.items():
+        print(f"  {k:17s} {v:.3f}")
+    env = checks.envelope_violations(bb, d.ref)
+    print("== envelope violations:", env if env else "none")
     bad = checks.summarize(res)
+    bad += [(k, "air window", v, 0.0) for k, v in blk.items() if v > 1e-3]
+    bad += [("envelope", n, v, lim) for n, v, lim in env]
     print("== violations:", bad if bad else "none")
 
     DOCS.mkdir(exist_ok=True)
